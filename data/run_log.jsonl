@@ -2130,3 +2130,4 @@
 {"captured_at":"2027-01-01T03:54:53Z","catalog_rows_new":1086,"destinations_requested":15,"failures":[],"wait_rows":783}
 {"captured_at":"2027-01-01T11:55:17Z","catalog_rows_new":0,"destinations_requested":15,"failures":[],"wait_rows":790}
 {"captured_at":"2027-01-01T19:07:57Z","catalog_rows_new":0,"destinations_requested":15,"failures":[],"wait_rows":790}
+{"captured_at":"2027-01-02T00:39:00Z","catalog_rows_new":1086,"destinations_requested":15,"failures":[],"wait_rows":790}
